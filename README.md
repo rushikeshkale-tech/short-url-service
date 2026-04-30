@@ -1,3 +1,18 @@
+# Short URL Service
+
+👨‍💻 Author: Rushikesh Kale  
+📌 Personal Learning Project  
+
+## Purpose
+This is a personal project created for learning backend development and API design.  
+The URL Shortening Service converts long URLs into short and shareable links.
+
+GitHub: https://github.com/rushikeshkale-tech  
+linkedin: https://www.linkedin.com/in/rushikeshkale-tech
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+
 # ShortLink - Full Stack URL Shortener
 
 ## Technologies
